@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="779.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gesbiblio.Controller.EtudiantController">
+   <children>
+      <Label layoutX="14.0" layoutY="55.0" text="Nom">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Label layoutX="14.0" layoutY="102.0" text="Prenom">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="14.0" layoutY="155.0" text="Email">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="-2.0" layoutY="200.0" text="MAtricule">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="nom" layoutX="69.0" layoutY="52.0" />
+      <TextField fx:id="prenom" layoutX="69.0" layoutY="99.0" />
+      <TextField fx:id="email" layoutX="69.0" layoutY="152.0" />
+      <TextField fx:id="matricule" layoutX="69.0" layoutY="197.0" />
+      <TableView fx:id="tableEtudiants" onMouseClicked="#chargerDonneesSelectionnees" layoutX="269.0" layoutY="41.0" prefHeight="293.0" prefWidth="490.0">
+        <columns>
+          <TableColumn fx:id="colId" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="colNom" prefWidth="88.79998779296875" text="Nom" />
+            <TableColumn fx:id="colPrenom" prefWidth="97.5999755859375" text="Prenom" />
+            <TableColumn fx:id="colEmail" prefWidth="118.20001220703125" text="Email" />
+            <TableColumn fx:id="colMatricule" prefWidth="102.0" text="Matricule" />
+        </columns>
+      </TableView>
+      <Button layoutX="31.0" layoutY="241.0" mnemonicParsing="false" onAction="#addEtudiant" style="-fx-background-color: green;" text="Ajouter" textFill="#e4dfdf" />
+      <Button layoutX="142.0" layoutY="300.0" mnemonicParsing="false" onAction="#supprimerEtudiant" style="-fx-background-color: red;" text="Supprimer" textFill="#efeaea" />
+      <Button layoutX="33.0" layoutY="303.0" mnemonicParsing="false" onAction="#modifierEtudiant" style="-fx-background-color: blue;" text="Modifier" textFill="#f4efef" />
+      <Button layoutX="144.0" layoutY="238.0" mnemonicParsing="false" onAction="#viderChamps" style="-fx-background-color: orange;" text="Annuler" textFill="#e7e3e3" />
+   </children>
+</AnchorPane>

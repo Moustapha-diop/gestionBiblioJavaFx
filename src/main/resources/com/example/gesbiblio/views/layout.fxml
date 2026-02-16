@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gesbiblio.HelloController">
+    <top>
+        <Pane prefHeight="70.0" prefWidth="600.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar layoutX="179.0" layoutY="22.0">
+                    <menus>
+                        <Menu mnemonicParsing="false" text="Accueil">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Close" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Etudiant">
+                            <items>
+                                <MenuItem mnemonicParsing="false" onAction="#afficheEtudiant" text="Lister etudiant" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Livre">
+                            <items>
+                                <MenuItem mnemonicParsing="false" onAction="#afficheLivre" text="Lister livre" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Emprunt">
+                            <items>
+                                <MenuItem mnemonicParsing="false" onAction="#afficheEmprunt" text="Lister emprunt" />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+            </children>
+        </Pane>
+    </top>
+    <center>
+        <StackPane fx:id="stackPane" />
+    </center>
+
+</BorderPane>

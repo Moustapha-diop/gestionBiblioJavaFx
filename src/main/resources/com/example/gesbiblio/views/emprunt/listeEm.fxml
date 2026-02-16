@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="789.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gesbiblio.Controller.EmpruntController">
+   <children>
+      <Label layoutX="32.0" layoutY="75.0" text="Livre" />
+      <Label layoutX="32.0" layoutY="122.0" text="ETudiant" />
+      <Label layoutX="12.0" layoutY="182.0" text="Date Retour" />
+      <Label layoutX="197.0" layoutY="14.0" text="Gestion Emprunt">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="livre" layoutX="119.0" layoutY="71.0" prefWidth="150.0" />
+      <ComboBox fx:id="etudiant" layoutX="122.0" layoutY="109.0" prefWidth="150.0" />
+      <DatePicker fx:id="dateRetour" layoutX="93.0" layoutY="178.0" />
+      <TableView fx:id="tableEmprunts" layoutX="318.0" layoutY="56.0" prefHeight="200.0" prefWidth="433.0">
+        <columns>
+          <TableColumn fx:id="colId" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="colLivre" prefWidth="75.0" text="Livre" />
+            <TableColumn fx:id="colEtudiant" prefWidth="98.19998168945312" text="Etudiant" />
+            <TableColumn fx:id="colDebut" prefWidth="74.79998779296875" text="Date debut " />
+            <TableColumn fx:id="colRetour" prefWidth="77.5999755859375" text="Date Retour" />
+        </columns>
+      </TableView>
+      <Button layoutX="29.0" layoutY="237.0" mnemonicParsing="false" style="-fx-background-color: green;" onAction="#addEmprunt" text="Ajouter" textFill="#faf6f6" />
+   </children>
+</AnchorPane>
